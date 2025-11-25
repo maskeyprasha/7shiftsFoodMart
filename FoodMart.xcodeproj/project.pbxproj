@@ -30,11 +30,6 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		182B5DE32ED1323A00BEBE67 /* FoodMart */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = FoodMart;
-			sourceTree = "<group>";
-		};
 		182B5DF42ED1323C00BEBE67 /* FoodMartTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = FoodMartTests;
@@ -43,6 +38,11 @@
 		182B5DFE2ED1323C00BEBE67 /* FoodMartUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = FoodMartUITests;
+			sourceTree = "<group>";
+		};
+		186CF5F52ED60F3900DCBC04 /* FoodMart */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FoodMart;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -75,10 +75,10 @@
 		182B5DD82ED1323A00BEBE67 = {
 			isa = PBXGroup;
 			children = (
-				182B5DE32ED1323A00BEBE67 /* FoodMart */,
 				182B5DF42ED1323C00BEBE67 /* FoodMartTests */,
 				182B5DFE2ED1323C00BEBE67 /* FoodMartUITests */,
 				182B5DE22ED1323A00BEBE67 /* Products */,
+				186CF5F52ED60F3900DCBC04 /* FoodMart */,
 			);
 			sourceTree = "<group>";
 		};
@@ -108,7 +108,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				182B5DE32ED1323A00BEBE67 /* FoodMart */,
+				186CF5F52ED60F3900DCBC04 /* FoodMart */,
 			);
 			name = FoodMart;
 			packageProductDependencies = (
