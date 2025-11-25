@@ -7,7 +7,7 @@
 import SwiftUI
 
 struct CategorySheet: View {
-    @ObservedObject var viewModel: FoodItemsListViewModel
+    @StateObject var viewModel: FoodItemsListViewModel
 
     var body: some View {
         BottomSheet {
